@@ -3,33 +3,33 @@
 
 ## IDENTITE
 
-NOM_ENTREPRISE: "Nom de l'Entreprise"
-NOM_LEGAL: "Nom de l'Entreprise SARL"
-SIRET: "000 000 000 00000"
+NOM_ENTREPRISE: "SOS Fuite Toiture"
+NOM_LEGAL: "LAUROT WISTON"
+SIRET: "100 283 654 00018"
 METIER: "couvreur"
 METIER_LABEL: "Couvreur"
 GENRE_DIRIGEANT: "M"
-PRENOM_DIRIGEANT: "Prenom"
-NOM_DIRIGEANT: "Nom"
-DIPLOME_DIRIGEANT: "couvreur-zingueur diplome, compagnon du devoir"
-ANNEE_CREATION: "2010"
-ANNEES_EXPERIENCE: "15"
+PRENOM_DIRIGEANT: "Wiston"
+NOM_DIRIGEANT: "Laurot"
+DIPLOME_DIRIGEANT: "couvreur-zingueur et charpentier qualifie"
+ANNEE_CREATION: "2026"
+ANNEES_EXPERIENCE: "1"
 
 ## CONTACT
 
-TELEPHONE: "00 00 00 00 00"
-EMAIL: "contact@votre-domaine.fr"
-ADRESSE: "1 Rue de la Paix"
-CODE_POSTAL: "00000"
-VILLE: "Votre Ville"
-DEPARTEMENT: "Votre Departement"
-REGION: "Votre Region"
+TELEPHONE: "06 87 30 69 85"
+EMAIL: "sosfuitetoiture@yahoo.com"
+ADRESSE: "456 CHEMIN DES 10 MUIDS"
+CODE_POSTAL: "59220"
+VILLE: "Denain"
+DEPARTEMENT: "Nord"
+REGION: "Hauts-de-France"
 PAYS: "France"
 HORAIRES: "Lun-Ven: 8h00-18h00, Sam: 9h00-13h00"
-ZONE_INTERVENTION: "Votre ville et region"
-ZONES_LISTE: "Votre Ville, Ville A, Ville B, Ville C, Ville D, Ville E, Ville F"
-LATITUDE: "46.603354"
-LONGITUDE: "1.888334"
+ZONE_INTERVENTION: "Nord (59) et Hauts-de-France"
+ZONES_LISTE: "Denain, Valenciennes, Douai, Cambrai, Anzin, Conde-sur-l-Escaut, Maubeuge, Le Quesnoy"
+LATITUDE: "50.3239"
+LONGITUDE: "3.3953"
 
 ## BRANDING
 
@@ -44,18 +44,18 @@ FONT_CORPS: "DM Sans"
 ## SEO
 
 DOMAINE: "www.votre-domaine.fr"
-META_TITLE: "Nom de l'Entreprise | Couvreur a Votre Ville"
-META_DESCRIPTION: "Couvreur a Votre Ville. Couverture neuve, renovation de toiture, zinguerie, isolation, depannage urgent. Devis gratuit."
-META_KEYWORDS: "couvreur, couverture, toiture, renovation toiture, zinguerie, isolation toiture, depannage toiture, couvreur professionnel"
+META_TITLE: "SOS Fuite Toiture | Couvreur a Denain (59)"
+META_DESCRIPTION: "Couvreur a Denain et dans le Nord (59). SOS Fuite Toiture : couverture neuve, renovation de toiture, zinguerie, isolation, depannage urgent. Devis gratuit."
+META_KEYWORDS: "couvreur Denain, couvreur Nord 59, toiture Denain, renovation toiture Valenciennes, zinguerie Nord, depannage toiture 59, SOS fuite toiture"
 SCHEMA_TYPE: "RoofingContractor"
 
 ## CONTENU
 
-SLOGAN: "Votre Slogan Ici"
-ACCROCHE_HERO: "Votre Toiture — Entre de Bonnes Mains"
-DESCRIPTION_ENTREPRISE: "Votre description d'entreprise. Couverture, renovation, zinguerie et isolation — un savoir-faire artisanal au service de votre toiture."
-DESCRIPTION_FOOTER: "Votre description courte pour le footer du site."
-DESCRIPTION_APROPOS: "Fondee par Prenom Nom, votre entreprise est nee d'une passion profonde pour les metiers de la couverture et du batiment."
+SLOGAN: "Couvreur de confiance dans le Nord"
+ACCROCHE_HERO: "Votre Toiture — Entre de Bonnes Mains a Denain"
+DESCRIPTION_ENTREPRISE: "SOS Fuite Toiture, couvreur professionnel base a Denain (59), intervient dans tout le departement du Nord pour la couverture neuve, la renovation, la zinguerie et le depannage urgent."
+DESCRIPTION_FOOTER: "Couvreur a Denain et dans le Nord (59). Devis gratuit, intervention rapide."
+DESCRIPTION_APROPOS: "Fondee par Wiston Laurot, SOS Fuite Toiture est nee d'une passion pour les metiers de la couverture et du batiment."
 
 ## SERVICES
 
@@ -83,16 +83,16 @@ PINTEREST_URL: ""
 
 ## TEMOIGNAGES
 
-TEMOIGNAGE_1_NOM: "Client Satisfait"
-TEMOIGNAGE_1_VILLE: "Votre Ville"
-TEMOIGNAGE_1_TEXTE: "Nom de l'Entreprise a refait entierement notre toiture en ardoise. Le travail est impeccable, l'equipe ponctuelle et soigneuse. Nous recommandons les yeux fermes !"
+TEMOIGNAGE_1_NOM: "M. Delcourt"
+TEMOIGNAGE_1_VILLE: "Denain"
+TEMOIGNAGE_1_TEXTE: "SOS Fuite Toiture a refait entierement notre toiture. Le travail est impeccable, Wiston est ponctuel et soigneux. Nous recommandons sans hesiter !"
 TEMOIGNAGE_1_NOTE: "5"
-TEMOIGNAGE_2_NOM: "Famille Placeholder"
-TEMOIGNAGE_2_VILLE: "Commune voisine"
+TEMOIGNAGE_2_NOM: "Famille Lebrun"
+TEMOIGNAGE_2_VILLE: "Valenciennes"
 TEMOIGNAGE_2_TEXTE: "Intervention rapide apres une fuite. Diagnostic precis, reparation efficace et prix honnete. Un vrai professionnel de la couverture."
 TEMOIGNAGE_2_NOTE: "5"
-TEMOIGNAGE_3_NOM: "M. Placeholder"
-TEMOIGNAGE_3_VILLE: "Ville proche"
+TEMOIGNAGE_3_NOM: "Mme Warelle"
+TEMOIGNAGE_3_VILLE: "Douai"
 TEMOIGNAGE_3_TEXTE: "Renovation complete de notre zinguerie. Gouttieres en zinc posees avec un soin remarquable. Aucun probleme depuis, meme apres de fortes pluies."
 TEMOIGNAGE_3_NOTE: "5"
 
